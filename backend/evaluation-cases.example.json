@@ -1,0 +1,8 @@
+[
+  {
+    "id": "EV-001",
+    "question": "What is the answer that should be found in one uploaded document?",
+    "expectedSourceIds": ["exact-uploaded-file-name.pdf"],
+    "expectedKeywords": ["important phrase", "required term"]
+  }
+]
